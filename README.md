@@ -1,5 +1,5 @@
 # Touch-Based Device Control System for Bedridden Patients
-A password-protected, touch-based assistive device control system built on the **ARM7 LPC2148** microcontroller and programmed in **Embedded C**. Designed for bedridden patients, this system enables effortless control of room lighting and caregiver alerts through a resistive touchscreen while preventing accidental or unauthorized via EEPROM-backed password authentication.
+A password-protected, touch-based assistive device control system built on the **ARM7 LPC2148** microcontroller and programmed in **Embedded C**. Designed for bedridden patients, this system enables effortless control of room lighting and caregiver emergency alerts through a resistive touchscreen while preventing accidental or unauthorized activation via EEPROM-backed password authentication.
 ## Overview
 Patients with limited mobility often require assistance for simple tasks such as turning room lights on/off or calling  a caregiver in an emergency. To prevent accidental activation, the touchscreen interface remains locked by default until an authorized user enters a valid password via 4x4 matrix keypad. Once unlocked, specific coordinate zones on the touchscreen toggle connected devices(LEDs) and trigger a caregiver emergency buzzer.
 ## Key Features
